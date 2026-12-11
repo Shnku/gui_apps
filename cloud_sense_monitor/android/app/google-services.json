@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "881435886799",
+    "project_id": "fcm-rpi-e9364",
+    "storage_bucket": "fcm-rpi-e9364.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:881435886799:android:1f959178bc978dfc95a3ba",
+        "android_client_info": {
+          "package_name": "com.example.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcUIg5zN3FVN2766LgfmRCvanZ0MFR4t8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
